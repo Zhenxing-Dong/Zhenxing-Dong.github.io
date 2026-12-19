@@ -32,4 +32,3 @@ I am a researcher at Huawei CBG, where I focus on developing HarmonyOS post-vali
 I obtained Ph.D. degree from Department of Electronic Engineering, Shanghai Jiao Tong University (SJTU) in 2025, supervised by Prof. Yuye Ling. I primarily work on co-designing optical systems and algorithms towards next-generation VR & AR displays. Before that, I received the B.Eng. degree in Information Engineering from South China University of Technology (SCUT) in 2020.
 
 Currently, my research interests cover GUI Agent and LLM-as-a-judge evaluation. Specifically, I seek to empower LLM to address the UX adaptation problems in HarmonyOS multi-device scenarios, and aim to enhance the task completion robustness of AI coding systems via adversarial multi-agent validation and loop engineering.
-

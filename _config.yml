@@ -4,7 +4,7 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Zhenxing
-middle_name: 
+middle_name:
 last_name: Dong
 contact_note: >
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
@@ -457,9 +457,8 @@ third_party_libraries:
         library: "https://cdn.jsdelivr.net/npm/echarts@{{version}}/dist/echarts.min.js"
         dark_theme: "https://cdn.jsdelivr.net/npm/echarts@{{version}}/theme/dark-fresh-cut.js"
     version: "5.5.0"
-  google_fonts:
-    url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+  # Google Fonts (Roboto / Roboto Slab) removed in favor of self-hosted
+  # Anthropic fonts: see assets/css/anthropic.css and _includes/head.liquid
   highlightjs:
     integrity:
       css:

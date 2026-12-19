@@ -5,7 +5,7 @@
 
 @use "sass:color";
 
-// Colors
+// Colors — Claude Code Docs palette (code.claude.com/docs)
 $red-color: #ff3636 !default;
 $red-color-dark: #b71c1c !default;
 $orange-color: #f29105 !default;
@@ -24,18 +24,29 @@ $pink-color: #f92080 !default;
 $pink-color-light: #ffdddd !default;
 $yellow-color: #efcc00 !default;
 
+// Claude brand
+$clay-color: #d97757 !default; // accent-brand  hsl(15 63.1% 59.6%)
+$clay-color-deep: #c96442 !default; // accent-main  hsl(15 55.6% 52.4%)
+$kraft-color: #d4a27f !default; // primary-light (link underline)
+
 $grey-color: #828282 !default;
 $grey-color-light: color.adjust($grey-color, $lightness: 40%);
-$grey-color-dark: #1c1c1d;
-$grey-900: #212529;
+$grey-color-dark: #141413; // text-000 ink
+$grey-900: #1f1e1d; // dark card bg
+
+// Claude paper / ink backgrounds
+$oat-color: #faf9f5 !default; // bg-100
+$cream-color: #f0eee6 !default; // bg-300
+$ink-color: #141413 !default; // text-000
+$dark-bg-color: #0f0f0e !default; // dark bg-400
 
 $white-color: #ffffff !default;
 $black-color: #000000 !default;
 
 // Theme colors
 
-$code-bg-color-light: rgba($purple-color, 0.05);
-$code-bg-color-dark: #2c3237 !default;
+$code-bg-color-light: #f0eee6 !default; // cream code background (light)
+$code-bg-color-dark: #1f1e1d !default; // bg-200 (dark)
 
 // Font awesome location
 $fa-font-path: "../webfonts";
