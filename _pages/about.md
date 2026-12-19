@@ -27,8 +27,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a researcher at Huawei CBG, where I focus on developing HarmonyOS post-validation agents and CLI tools to improve the accuracy and functional completeness of code generation. The latest verification and remediation agent has been integrated into DevEco Code.
+I am a researcher at Huawei CBG, where I develop validation agents and CLI tools for HarmonyOS application development.
 
-I obtained Ph.D. degree from Department of Electronic Engineering, Shanghai Jiao Tong University (SJTU) in 2025, supervised by Prof. Yuye Ling. I primarily work on co-designing optical systems and algorithms towards next-generation VR & AR displays. Before that, I received the B.Eng. degree in Information Engineering from South China University of Technology (SCUT) in 2020.
+I received my Ph.D. in Electronic Engineering from Shanghai Jiao Tong University (SJTU) in 2025, advised by Prof. Yuye Ling. My doctoral research focused on the co-design of optical systems and algorithms for next-generation VR/AR displays. I received my B.Eng. in Information Engineering from South China University of Technology (SCUT) in 2020.
 
-Currently, my research interests cover GUI Agent and LLM-as-a-judge evaluation. Specifically, I seek to empower LLM to address the UX adaptation problems in HarmonyOS multi-device scenarios, and aim to enhance the task completion robustness of AI coding systems via adversarial multi-agent validation and loop engineering.
+My research has since expanded into post-validation for AI coding. Specifically, I aim to improve the accuracy and functional completeness of AI-generated code through rapid closed-loop feedback, while ensuring a high-quality user experience for HarmonyOS applications.
