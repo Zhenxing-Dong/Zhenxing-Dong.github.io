@@ -2,64 +2,56 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
-nav: false
+nav: true
 nav_order: 3
-display_categories: [work, fun]
-horizontal: false
+_styles: |
+  .project-item {
+    margin-bottom: 2rem;
+  }
+  .project-title {
+    margin-top: 1.5rem;
+    margin-bottom: 0.4rem;
+    font-size: 1.75rem;
+    font-weight: 500;
+  }
+  .project-title a {
+    color: var(--global-text-color) !important;
+    text-decoration: none;
+  }
+  .project-title a:hover {
+    color: var(--global-theme-color) !important;
+    text-decoration: underline;
+  }
+  .project-divider {
+    margin-top: 0.35rem;
+    margin-bottom: 1rem;
+    border-top: 1px solid var(--global-divider-color);
+  }
+  .project-description {
+    line-height: 1.65;
+    margin-bottom: 1rem;
+  }
+  .project-figure {
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+  }
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
-
-{% else %}
-
-<!-- Display projects without categories -->
-
-{% assign sorted_projects = site.projects | sort: "importance" %}
-
-  <!-- Generate cards for each project -->
-
-{% if page.horizontal %}
-
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
+<div class="project-item">
+  <h2 class="project-title">
+    <a href="https://zhenxing-dong.github.io/Motion-Hologram/" target="_blank" rel="external nofollow noopener">Motion Hologram</a>
+  </h2>
+  <hr class="project-divider">
+  <p class="project-description">
+    Motion Hologram is a holographic display technique that jointly optimizes a single hologram and a learnable motion trajectory within a deep reinforcement learning framework, producing photorealistic, speckle-free, full-color 3D displays with a commercial spatial light modulator.
+  </p>
+  <figure class="project-figure">
+    <img
+      src="{{ '/assets/img/publication_preview/motion.gif' | relative_url }}"
+      class="img-fluid rounded z-depth-1"
+      alt="Motion Hologram demo"
+      loading="lazy"
+    >
+    <figcaption class="caption">Motion Hologram demo.</figcaption>
+  </figure>
 </div>
